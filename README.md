@@ -21,7 +21,7 @@
 
 | № | Тема работы | Отчёт (Markdown) | Файл (Word) | Исходное условие |
 | :-: | :--- | :---: | :---: | :---: |
-| **04** | Оценка рисков мобильного банка *(Ситуация № 4)* | [Открыть](homework/hw_04/report.md) | [Скачать](homework/hw_04/report.docx) | [DOCX](materials/homework_04_assignment.docx) |
+| **06** | Оценка рисков мобильного банка *(Ситуация № 6)* | [Открыть](homework/hw_04/report.md) | [Скачать](homework/hw_06/report.docx) | [DOCX](materials/homework_06_assignment.docx) |
 
 ---
 
