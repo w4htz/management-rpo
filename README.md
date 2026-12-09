@@ -11,44 +11,46 @@
 
 | Директория | Назначение |
 | :--- | :--- |
-| `homework/` | Домашние задания и расчётные кейсы |
-| `practice/` | Практические, самостоятельные и проектные работы |
-| `materials/` | Лекционные презентации и исходные условия заданий |
+| [`homework/`](homework/homework_06) | Домашние задания и расчётные кейсы |
+| [`Practice/`](Practice) | Практические, самостоятельные и проектные работы |
+| [`Materials/`](Materials) | Лекционные презентации и исходные условия заданий |
 
 ---
 
 ## Домашние задания
 
-| № | Тема работы | Отчёт (Markdown) | Файл (Word) | Исходное условие |
-| :-: | :--- | :---: | :---: | :---: |
-| **06** | Оценка рисков мобильного банка *(Ситуация № 6)* | [Открыть](homework/hw_04/report.md) | [Скачать](homework/hw_06/report.docx) | [DOCX](materials/homework_06_assignment.docx) |
+| № | Тема работы | Отчёт (Markdown) | Исходное условие |
+| :-: | :--- | :---: | :---: |
+| **06** | Оценка рисков IT-проекта *(Ситуация № 6 — «Умный город»)* | [Открыть](homework/homework_06/README.md) | [DOCX](Materials/homework_04_assignment.docx) |
 
 ---
 
 ## Практические и проектные работы
 
-| № | Название работы | Отчёт (Markdown) | Файл (Word) | Исходное условие |
-| :-: | :--- | :---: | :---: | :---: |
-| **01** | История развития менеджмента | [Открыть](practice/01_history/report.md) | [Скачать](practice/01_history/report.docx) | [PDF](materials/history_assignment.pdf) |
-| **02** | Организации и их виды | [Открыть](practice/02_organizations/report.md) | [Скачать](practice/02_organizations/report.docx) | [PDF](materials/organizations_assignment.pdf) |
-| **03** | Система менеджмента *(кейс «БиоБаланс» / CoffeeTime)* | [Открыть](practice/03_management_system/report.md) | [Скачать](practice/03_management_system/report.docx) | [PDF](materials/coffeetime_assignment.pdf) |
-| **04** | Сравнительный анализ управленческих подходов *(ВкусВилл × Лента)* | [Открыть](practice/04_comparison/report.md) | [Скачать](practice/04_comparison/report.docx) | [PDF](materials/comparison_assignment.pdf) |
-| **05** | Планирование и контроль IT-проектов | [Открыть](practice/05_planning/report.md) | [Скачать](practice/05_planning/report.docx) | [PDF](materials/planning_assignment.pdf) |
-| **06** | Самостоятельная работа — карта рисков | [Открыть](practice/06_risk_map/report.md) | [Скачать](practice/06_risk_map/report.docx) | [PDF](materials/risk_map_assignment.pdf) |
-| **07** | SWOT-анализ IT-проектов | [Открыть](practice/07_swot/report.md) | [Скачать](practice/07_swot/report.docx) | [PDF](materials/swot_assignment.pdf) |
-| **08** | RACI-матрица «Умный город» | [Открыть](practice/08_raci/report.md) | [Скачать](practice/08_raci/report.docx) | [PDF](materials/raci_assignment.pdf) |
+| № | Название работы | Папка с работой | Исходное условие |
+| :-: | :--- | :---: | :---: |
+| **01** | История развития менеджмента | [lesson_01](Practice/lesson_01) | [PDF](Materials/history_assignment.pdf) |
+| **02** | Организации и их виды | [lesson_02](Practice/lesson_02) | [PDF](Materials/organizations_assignment.pdf) |
+| **03** | Система менеджмента *(кейс «БиоБаланс» / CoffeeTime)* | [lesson_03](Practice/lesson_03) | — |
+| **04** | Сравнительный анализ управленческих подходов *(ВкусВилл × Лента)* | [lesson_04](Practice/lesson_04) | [PDF](Materials/comparison_assignment.pdf) |
+| **05** | Планирование и контроль IT-проектов | [lesson_05](Practice/lesson_05) | [PDF](Materials/planning_assignment.pdf) |
+| **06** | Самостоятельная работа — карта рисков | [lesson_06](Practice/lesson_06) | [PDF](Materials/risk_map_assignment.pdf) |
+| **07** | SWOT-анализ IT-проектов | [lesson_07](Practice/lesson_07) | [PDF](Materials/swot_assignment.pdf) |
+| **08** | Оценка рисков мобильного банка *(Ситуация № 4)* | [lesson_08](Practice/lesson_08) | [DOCX](Materials/homework_04_assignment.docx) |
+| **09** | RACI-матрица «Умный город» | [raci_city](Practice/raci_city) | [PDF](Materials/raci_assignment.pdf) |
 
 ---
 
 ## Материалы преподавателя
 
-* [Риски как объект управления](materials/risk_lecture.pdf) — лекционная презентация
-* [Распределение обязанностей — RACI](materials/raci_lecture.pdf) — лекционная презентация
+* [Риски как объект управления](Materials/risk_lecture.pdf) — лекционная презентация
+* [Распределение обязанностей — RACI](Materials/raci_lecture.pdf) — лекционная презентация
+* [Каталог всех материалов](Materials/README.md) — список исходных заданий курса
 
 ---
 
 ## Навигация и примечания
 
-* Для быстрого просмотра текста и расчётов прямо в браузере переходите по ссылкам в колонке **Отчёт (Markdown)**.
-* Для загрузки оформленных документов для сдачи используйте ссылки в колонке **Файл (Word)**.
+* Все ссылки в таблицах относительные и работают напрямую в интерфейсе GitHub.
+* Внутри папок `Practice/lesson_01` – `lesson_08` и `Practice/raci_city` размещены отчёты в форматах Markdown и Word.
 * Нумерация папок используется исключительно как внутренний идентификатор работ в репозитории и не привязана к сквозной нумерации занятий в расписании.
